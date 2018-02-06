@@ -20,12 +20,12 @@ g++ Shared.cpp Node.cpp -o Node -lssl -lcrypto
 ```
 ./KeyManager
 ```
-- In order to run the experiment, enter 's' for Snapshot operation. This command will automatically generate 25 new nodes based on the hard-coded configuration in KM code.
-```
-```
+- In order to run the experiment, enter 's' for Snapshot operation. This command will automatically generate 25 new nodes based on the hard-coded configuration in KM code. As the result, in KM directory, there will be 25 node configuration files (.ncfg) that hold the information for each new node.
+
 Note: If necessary, use this command to run the group member's code in C++.
 ```
 ./Node X.ncfg
 ```
 
 3. Compile GREP code
+- Run ```make``` command
