@@ -1,7 +1,9 @@
-The system supported by current GREP configuration consist of:
+The system supported by current GREP configuration consists of:
 
-1. Key Manager: a central entity that manages and distributes the key materials to legitimate group members. In this system, the link:https://github.com/krizki/Key-Manager[Key Manager] is written in C++ code.
+1. Key Manager (KM): a central entity that manages and distributes the key materials to legitimate group members. In this system, the link:https://github.com/krizki/Key-Manager[Key Manager] is written in C++ code.
 
-2. Border Router: an entity that connects the group with external party. Border router is implemented for Contiki and a constrained device.
+2. Border Router (BR): an entity that connects the group with external party. Border router is implemented for Contiki and a constrained device.
 
 3. Group Member: the node that belongs to a group secured by using GREP. The node is implemented for Contiki and contained device.
+
+KM --> BR --> Group Members
