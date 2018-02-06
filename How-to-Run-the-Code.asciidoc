@@ -12,12 +12,20 @@ or
 ```
 g++ -std=c++11 Shared.cpp KeyManager.cpp -o KeyManager -lssl -lcrypto -fpermissive
 ```
-If necessary, use this command to compile the group member's code in C++.
+Note: If necessary, use this command to compile the group member's code in C++.
 ```
 g++ Shared.cpp Node.cpp -o Node -lssl -lcrypto
 ```
+- Run Key Manager
+```
+./KeyManager
+```
+- In order to run the experiment, enter 's' for Snapshot operation. This command will automatically generate 25 new nodes based on the hard-coded configuration in KM code.
+```
+```
+Note: If necessary, use this command to run the group member's code in C++.
+```
+./Node X.ncfg
+```
 
--
--
-
-3. 
+3. Compile GREP code
