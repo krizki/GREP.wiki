@@ -1,3 +1,3 @@
-# link:http://ieeexplore.ieee.org/document/7543761/?reload=true[GREP]
+# 
 
 This project is the implementation of GREP, a highly scalable and efficient group rekeying protocol. GREP is implemented for Contiki (3.0 and 2.7) and constrained platforms (e.g. Tmote Sky, SmartRF, and Zolertia Firefly).
