@@ -3,8 +3,20 @@
 apt-get install libssl-dev
 ```
 
-2. Run the Key Manager (KM)
-- 
+2. Run the Key Manager (KM) code
+- Compile the code
+```
+g++ Shared.cpp KeyManager.cpp -o KeyManager -lssl -lcrypto -fpermissive
+```
+or
+```
+g++ -std=c++11 Shared.cpp KeyManager.cpp -o KeyManager -lssl -lcrypto -fpermissive
+```
+If necessary, use this command to compile the group member's code in C++.
+```
+g++ Shared.cpp Node.cpp -o Node -lssl -lcrypto
+```
+
 -
 -
 
