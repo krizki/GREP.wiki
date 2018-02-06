@@ -1,9 +1,9 @@
-1. Install OpenSSL
+A. Install OpenSSL
 ```
 apt-get install libssl-dev
 ```
 
-2. Run the Key Manager (KM) code
+B. Run the Key Manager (KM) code
 a. Compile the code
 ```
 g++ Shared.cpp KeyManager.cpp -o KeyManager -lssl -lcrypto -fpermissive
@@ -27,7 +27,7 @@ Note: If necessary, use this command to run the group member's code in C++.
 ./Node X.ncfg
 ```
 
-3. Compile GREP code
+C. Compile GREP code
 a. Change the configuration in the perl script: the KM directory and GREP directory.
 b. Run ```make``` command
 ```
