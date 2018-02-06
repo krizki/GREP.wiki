@@ -1,9 +1,9 @@
-A. Install OpenSSL
+1. Install OpenSSL
 ```
 apt-get install libssl-dev
 ```
 
-B. Run the Key Manager (KM) code
+2. Run the Key Manager (KM) code
 a. Compile the code
 ```
 g++ Shared.cpp KeyManager.cpp -o KeyManager -lssl -lcrypto -fpermissive
@@ -21,13 +21,12 @@ b. Run Key Manager
 ./KeyManager
 ```
 c. In order to run the experiment, enter 's' for Snapshot operation. This command will automatically generate 25 new nodes based on the hard-coded configuration in KM code. As the result, in KM directory, there will be 25 node configuration files (.ncfg) that hold the information for each new node.
-
 Note: If necessary, use this command to run the group member's code in C++.
 ```
 ./Node X.ncfg
 ```
 
-C. Compile GREP code
+3. Compile GREP code
 a. Change the configuration in the perl script: the KM directory and GREP directory.
 b. Run ```make``` command
 ```
