@@ -4,7 +4,7 @@ apt-get install libssl-dev
 ```
 
 2. Run the Key Manager (KM) code
-- Compile the code
+a. Compile the code
 ```
 g++ Shared.cpp KeyManager.cpp -o KeyManager -lssl -lcrypto -fpermissive
 ```
@@ -16,22 +16,22 @@ Note: If necessary, use this command to compile the group member's code in C++.
 ```
 g++ Shared.cpp Node.cpp -o Node -lssl -lcrypto
 ```
-- Run Key Manager
+b. Run Key Manager
 ```
 ./KeyManager
 ```
-- In order to run the experiment, enter 's' for Snapshot operation. This command will automatically generate 25 new nodes based on the hard-coded configuration in KM code. As the result, in KM directory, there will be 25 node configuration files (.ncfg) that hold the information for each new node.
+c. In order to run the experiment, enter 's' for Snapshot operation. This command will automatically generate 25 new nodes based on the hard-coded configuration in KM code. As the result, in KM directory, there will be 25 node configuration files (.ncfg) that hold the information for each new node.
 
 Note: If necessary, use this command to run the group member's code in C++.
 ```
 ./Node X.ncfg
 ```
 
-2. Compile GREP code
-- Change the configuration in the perl script: the KM directory and GREP directory.
-- Run ```make``` command
+3. Compile GREP code
+a. Change the configuration in the perl script: the KM directory and GREP directory.
+b. Run ```make``` command
 ```
 make TARGET=<board_type>
 ```
 The ```board_type``` is the board/constrained device specific type such as ```sky``` (for Tmote Sky), ```cc2538dk``` (for SmartRF), ```zoul``` (for Zolertia). The Perl script will copy 25 node configuration files from KM directory. Perl script will generate 25 customized C files from each configuration file. Then Makefile will compile each C files and generate the binary files.
-- Load/download the binary file to the board/constrained device
+c. Load/download the binary file to the board/constrained device
