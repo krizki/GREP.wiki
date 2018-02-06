@@ -27,7 +27,7 @@ Note: If necessary, use this command to run the group member's code in C++.
 ./Node X.ncfg
 ```
 
-3. Compile GREP code
+2. Compile GREP code
 - Change the configuration in the perl script: the KM directory and GREP directory.
 - Run ```make``` command
 ```
