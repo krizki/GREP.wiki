@@ -1,5 +1,3 @@
-# Dor
-
 0. Install OpenSSL
 
 ```apt-get install libssl-dev```
