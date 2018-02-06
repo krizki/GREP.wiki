@@ -6,4 +6,4 @@ The system supported by current GREP configuration consists of:
 
 3. Group Member: the node that belongs to a group secured by using GREP. The node is implemented for Contiki and contained device.
 
-KM --> BR --> Group Members
+KM -> BR -> Group Members
